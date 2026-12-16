@@ -1,1 +1,1 @@
-API endpoint: /api/v2/users (ветка main)
+API endpoint: /api/v2/users (объединенный API)
